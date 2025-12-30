@@ -1,42 +1,235 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.app-container {
+  display: flex;
+  height: 100vh;
+  background: #1e1e1e;
+  color: #d4d4d4;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  font-size: 13px;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.sidebar {
+  width: 280px;
+  background: #252526;
+  border-right: 1px solid #3e3e42;
+  display: flex;
+  flex-direction: column;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.sidebar-header {
+  padding: 8px;
+  border-bottom: 1px solid #3e3e42;
+  display: flex;
+  gap: 4px;
 }
 
-.card {
-  padding: 2em;
+.icon-btn {
+  background: transparent;
+  border: 1px solid #3e3e42;
+  color: #d4d4d4;
+  padding: 4px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 3px;
 }
 
-.read-the-docs {
-  color: #888;
+.icon-btn:hover {
+  background: #3e3e42;
+}
+
+.languages-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.lang-item {
+  display: flex;
+  align-items: center;
+  padding: 6px 12px;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.lang-item:hover {
+  background: #2a2d2e;
+}
+
+.lang-item.selected {
+  background: #37373d;
+}
+
+.lang-item input[type="checkbox"] {
+  cursor: pointer;
+}
+
+.lang-name {
+  flex: 1;
+}
+
+.lang-percent {
+  color: #858585;
+  font-size: 12px;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.toolbar {
+  padding: 8px 12px;
+  border-bottom: 1px solid #3e3e42;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.filter-input {
+  flex: 1;
+  max-width: 200px;
+  padding: 4px 8px;
+  background: #3c3c3c;
+  border: 1px solid #3e3e42;
+  color: #d4d4d4;
+  border-radius: 3px;
+  font-size: 13px;
+}
+
+.filter-input::placeholder {
+  color: #858585;
+}
+
+.table-container {
+  flex: 1;
+  overflow: auto;
+}
+
+.strings-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1e1e1e;
+}
+
+.strings-table thead {
+  position: sticky;
+  top: 0;
+  background: #2d2d30;
+  z-index: 1;
+}
+
+.strings-table th {
+  padding: 8px 12px;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 1px solid #3e3e42;
+  border-right: 1px solid #3e3e42;
+  white-space: nowrap;
+}
+
+.strings-table th:last-child {
+  border-right: none;
+}
+
+.strings-table td {
+  padding: 0;
+  border-bottom: 1px solid #2d2d30;
+  border-right: 1px solid #2d2d30;
+  vertical-align: top;
+}
+
+.strings-table td:last-child {
+  border-right: none;
+}
+
+.col-key {
+  width: 250px;
+  min-width: 200px;
+}
+
+.col-translation {
+  width: 300px;
+  min-width: 200px;
+}
+
+.col-comment {
+  width: 350px;
+  min-width: 250px;
+}
+
+.col-state {
+  width: 100px;
+}
+
+.cell-key {
+  padding: 8px 12px !important;
+  font-weight: 500;
+  color: #d4d4d4;
+}
+
+.cell-translation,
+.cell-comment {
+  padding: 0 !important;
+}
+
+.cell-state {
+  padding: 8px 12px !important;
+  color: #858585;
+  font-size: 12px;
+}
+
+.cell-display {
+  padding: 8px 12px;
+  min-height: 32px;
+  cursor: text;
+  width: 100%;
+}
+
+.cell-display:hover {
+  background: #2a2d2e;
+}
+
+.cell-display .placeholder {
+  color: #858585;
+  font-style: italic;
+}
+
+.cell-input {
+  width: 100%;
+  padding: 8px 12px;
+  background: #3c3c3c;
+  border: 1px solid #007acc;
+  color: #d4d4d4;
+  font-family: inherit;
+  font-size: inherit;
+  outline: none;
+}
+
+.strings-table tbody tr:hover {
+  background: #252526;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #424242;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4e4e4e;
 }

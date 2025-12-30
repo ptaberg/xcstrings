@@ -1,5 +1,3 @@
-#!/usr/bin/env node
-
 import { Command } from "commander";
 import express from "express";
 import fs from "fs";
@@ -32,7 +30,7 @@ program
       res.sendStatus(200);
     });
 
-    app.get("*", (_, res) => {
+    app.use((_, res) => {
       res.sendFile(path.join(webDir, "index.html"));
     });
 

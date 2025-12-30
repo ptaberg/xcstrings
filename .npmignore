@@ -1,0 +1,11 @@
+src/
+web/
+node_modules/
+*.ts
+!dist/**/*.d.ts
+tsconfig*.json
+tsup.config.ts
+.gitignore
+.git/
+*.log
+.DS_Store

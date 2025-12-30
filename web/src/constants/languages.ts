@@ -1,0 +1,125 @@
+export const LANGUAGE_NAMES: Record<string, string> = {
+  // English variants
+  en: 'English',
+  'en-US': 'English (United States)',
+  'en-GB': 'English (United Kingdom)',
+  'en-AU': 'English (Australia)',
+  'en-CA': 'English (Canada)',
+  'en-IN': 'English (India)',
+  'en-IE': 'English (Ireland)',
+  'en-NZ': 'English (New Zealand)',
+  'en-SG': 'English (Singapore)',
+  'en-ZA': 'English (South Africa)',
+
+  // Chinese variants
+  'zh-Hans': 'Chinese, Simplified',
+  'zh-Hant': 'Chinese, Traditional',
+  'zh-CN': 'Chinese (China)',
+  'zh-TW': 'Chinese (Taiwan)',
+  'zh-HK': 'Chinese (Hong Kong)',
+
+  // Spanish variants
+  es: 'Spanish',
+  'es-ES': 'Spanish (Spain)',
+  'es-MX': 'Spanish (Mexico)',
+  'es-419': 'Spanish (Latin America)',
+  'es-AR': 'Spanish (Argentina)',
+  'es-CL': 'Spanish (Chile)',
+  'es-CO': 'Spanish (Colombia)',
+
+  // Portuguese variants
+  pt: 'Portuguese',
+  'pt-BR': 'Portuguese (Brazil)',
+  'pt-PT': 'Portuguese (Portugal)',
+
+  // French variants
+  fr: 'French',
+  'fr-FR': 'French (France)',
+  'fr-CA': 'French (Canada)',
+  'fr-CH': 'French (Switzerland)',
+
+  // German variants
+  de: 'German',
+  'de-DE': 'German (Germany)',
+  'de-AT': 'German (Austria)',
+  'de-CH': 'German (Switzerland)',
+
+  // Arabic variants
+  ar: 'Arabic',
+  'ar-SA': 'Arabic (Saudi Arabia)',
+  'ar-AE': 'Arabic (United Arab Emirates)',
+
+  // Other major languages
+  ja: 'Japanese',
+  ko: 'Korean',
+  it: 'Italian',
+  ru: 'Russian',
+  tr: 'Turkish',
+  nl: 'Dutch',
+  pl: 'Polish',
+  sv: 'Swedish',
+  da: 'Danish',
+  fi: 'Finnish',
+  no: 'Norwegian',
+  nb: 'Norwegian Bokmål',
+
+  // Additional European languages
+  el: 'Greek',
+  cs: 'Czech',
+  sk: 'Slovak',
+  hu: 'Hungarian',
+  ro: 'Romanian',
+  hr: 'Croatian',
+  uk: 'Ukrainian',
+  bg: 'Bulgarian',
+  sr: 'Serbian',
+  sl: 'Slovenian',
+
+  // Asian languages
+  th: 'Thai',
+  vi: 'Vietnamese',
+  id: 'Indonesian',
+  ms: 'Malay',
+  hi: 'Hindi',
+  he: 'Hebrew',
+  fa: 'Persian',
+  ur: 'Urdu',
+  bn: 'Bengali',
+  ta: 'Tamil',
+  te: 'Telugu',
+  mr: 'Marathi',
+  gu: 'Gujarati',
+  kn: 'Kannada',
+  ml: 'Malayalam',
+  pa: 'Punjabi',
+
+  // Other languages
+  ca: 'Catalan',
+  is: 'Icelandic',
+  lt: 'Lithuanian',
+  lv: 'Latvian',
+  et: 'Estonian',
+  ka: 'Georgian',
+  hy: 'Armenian',
+  az: 'Azerbaijani',
+  kk: 'Kazakh',
+  uz: 'Uzbek',
+  mn: 'Mongolian',
+  km: 'Khmer',
+  lo: 'Lao',
+  my: 'Burmese',
+  ne: 'Nepali',
+  si: 'Sinhala',
+  sw: 'Swahili',
+  af: 'Afrikaans',
+  sq: 'Albanian',
+  am: 'Amharic',
+  eu: 'Basque',
+  be: 'Belarusian',
+  bs: 'Bosnian',
+  gl: 'Galician',
+  mk: 'Macedonian',
+  mt: 'Maltese',
+  cy: 'Welsh',
+}
+
